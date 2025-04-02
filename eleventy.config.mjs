@@ -9,9 +9,10 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("date", dateFilter);
 
-  eleventyConfig.addPassthroughCopy("src/admin/config.yml");
+  eleventyConfig.addPassthroughCopy("src/admin/assets/*");
   eleventyConfig.addPassthroughCopy("src/assets/*");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
+  eleventyConfig.addPassthroughCopy("src/main.css");
 
   return {
     dir: {
