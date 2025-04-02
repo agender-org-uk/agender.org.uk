@@ -1,5 +1,6 @@
 {
   "include": ["."],
+  "exclude": ["node_modules"],
   "compilerOptions": {
     "target": "ES2022",
     "module": "CommonJS",
