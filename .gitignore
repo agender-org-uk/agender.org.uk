@@ -26,3 +26,7 @@ test/stubs-layout-cache/_includes/*.js
 .sass-cache
 src/assets/all.css.map
 src/assets/all.css
+
+node_modules
+.env
+.vercel
