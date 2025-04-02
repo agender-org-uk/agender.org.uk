@@ -6,7 +6,7 @@
   "type": "commonjs",
   "scripts": {
     "build": "tinacms build && eleventy",
-    "dev": "TINA_PUBLIC_IS_LOCAL=true tinacms dev -c \"eleventy --serve --port $PORT\""
+    "dev": "TINA_PUBLIC_IS_LOCAL=false tinacms dev -c \"eleventy --serve --port $PORT\""
   },
   "author": "",
   "license": "MIT",

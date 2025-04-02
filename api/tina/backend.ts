@@ -1,7 +1,7 @@
 import { TinaNodeBackend, LocalBackendAuthProvider } from "@tinacms/datalayer";
 import { TinaAuthJSOptions, AuthJsBackendAuthProvider } from "tinacms-authjs";
 
-import databaseClient from "../../tina/__generated__/databaseClient.js";
+import databaseClient from "../../tina/__generated__/databaseClient";
 import { IncomingMessage, ServerResponse } from "http";
 
 const isLocal = process.env.TINA_PUBLIC_IS_LOCAL === "true";

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { createDatabase, createLocalDatabase } from "@tinacms/datalayer";
 
 // Change this to your chosen git provider
