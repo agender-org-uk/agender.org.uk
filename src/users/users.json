@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "name": "Joe Roberts",
+      "email": "joe@engiqueer.net",
+      "username": "joe@engiqueer.net",
+      "password": "admin"
+    }
+  ]
+}
