@@ -1,6 +1,7 @@
 import { defineConfig, LocalAuthProvider } from "tinacms";
 
 import {
+  DefaultAuthJSProvider,
   TinaUserCollection,
   UsernamePasswordAuthJSProvider,
 } from "tinacms-authjs/dist/tinacms";
@@ -17,9 +18,7 @@ const branch =
 export default defineConfig({
   branch,
   contentApiUrlOverride: "/api/tina/gql",
-  authProvider: isLocal
-    ? new LocalAuthProvider()
-    : new UsernamePasswordAuthJSProvider(),
+  authProvider: isLocal ? new LocalAuthProvider() : new DefaultAuthJSProvider(),
 
   build: {
     outputFolder: "admin",
@@ -36,9 +35,9 @@ export default defineConfig({
     collections: [
       TinaUserCollection,
       {
-        name: "post",
-        label: "Posts",
-        path: "src/posts",
+        name: "page",
+        label: "Pages",
+        path: "src/pages",
         fields: [
           {
             type: "string",
