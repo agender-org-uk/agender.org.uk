@@ -5,12 +5,12 @@ eleventyNavigation:
   key: Join Us
   order: 5
 ---
-Membership is free and open to all Civil Service staff and contractors. You can join as:
+Membership is free and open to all civil servants. You can join as:
 
 * a full member
 * an ally or friend
 
-Full Membership is open to staff in government departments, agencies and other appropriate non-departmental bodies who know or understand themselves to be trans or intersex where both are defined in the widest sense.
+Full Membership is open to civil servants in government departments, agencies and other appropriate non-departmental bodies who know or understand themselves to be trans or intersex where both are defined in the widest sense.
 
 Allies are friends, relatives and colleagues who support our aims and objectives. Our allies stand up for trans and intersex people within the workplace, support our full members and spread the word about a:gender. Together we can remove barriers and become agents for positive change.
 

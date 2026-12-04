@@ -44,29 +44,3 @@ Gender reassignment was previously covered by the Sex Discrimination Act. The Eq
 
 [Read more about the Equality Act 2010.](https://www.legislation.gov.uk/ukpga/2010/15/contents)
 
-The Workplace and Gender Reassignment
--------------------------------------
-
-The Workplace and Gender Reassignment is published by a:gender, and gives general advice to civil servants about transsexualism and gender reassignment issues relevant to Civil Service employees.
-
-  
-This guide is designed to help civil servants provide a working environment that meets the needs of transsexual people, supports their aspirations and improves life chances for them and their families. 
-
-The Workplace and Gender Reassignment is currently being updated, and has been removed from GOV.UK for the time being. 
-
-Talent Action Plan
-------------------
-
-The Talent Action Plan is designed to remove barriers to success for talented civil servants from underrepresented groups by understanding the issues they face and creating solutions.
-
-The under-represented groups are those:
-
-*   declaring a Black, Asian or Minority-Ethnic (BAME) background
-    
-*   declaring a disability or health condition
-    
-*   who identify as lesbian, gay, bisexual or transgender (LGB or T)
-    
-The Talent Action Plan is part of the ongoing Civil Service Reform programme. It was published in 2014.
-  
-[Read more about the Talent Action Plan](https://www.gov.uk/government/collections/talent-action-plan)
