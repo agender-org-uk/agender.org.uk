@@ -12,7 +12,11 @@
   },
   "routes": [
     {
-      "pattern": "new.agender.org.uk",
+      "pattern": "agender.org.uk",
+      "custom_domain": true,
+    },
+    {
+      "pattern": "www.agender.org.uk",
       "custom_domain": true,
     },
   ],
