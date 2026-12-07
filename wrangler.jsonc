@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "new-agender-org-uk",
+  "name": "agender-org-uk",
   // Update to today's date
   "compatibility_date": "2025-06-07",
   "compatibility_flags": ["nodejs_compat"],
